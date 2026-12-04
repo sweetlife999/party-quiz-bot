@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Party Bot" width="160">
+</p>
+
 # 🎄 Party Bot — викторина для корпоратива
 
 [![tests](https://github.com/sweetlife999/party-quiz-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/sweetlife999/party-quiz-bot/actions/workflows/tests.yml)
